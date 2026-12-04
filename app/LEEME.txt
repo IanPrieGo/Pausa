@@ -1,0 +1,10 @@
+﻿======================================================
+  APP PAUSA - APLICACIÓN NATIVA PARA WINDOWS
+======================================================
+
+Para iniciar la aplicación:
+Simplemente haz doble clic en: AppPausa.exe
+(O en Abrir_App_Pausa.html si prefieres abrirlo en tu navegador)
+
+- Se abrirá en una ventana de aplicación nativa e independiente.
+- No requiere instalación previa.
